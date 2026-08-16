@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website van Yorben Bogaert, eerstejaarsstudent Programmeren aan Arteveldehogeschool.">
+    <title>Yorben Bogaert | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero" id="home">
+        <nav class="main-nav">
+            <a class="logo" href="#home">Yorben Bogaert</a>
+            <div class="nav-links">
+                <a href="#over">Over</a>
+                <a href="#studie">Studie</a>
+                <a href="#ervaring">Ervaring</a>
+                <a href="#skills">Tech</a>
+                <a href="#projecten">Projecten</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <p class="badge">Eerstejaarsstudent Programmeren - Arteveldehogeschool</p>
+            <h1>Ik bouw digitale oplossingen die helder, bruikbaar en mensgericht zijn.</h1>
+            <p class="intro">
+                Ik ben Yorben Bogaert. Ik ontdek elke dag hoe code ideeen omzet in echte producten,
+                en ik wil uitgroeien tot een developer die sterke software combineert met een fijne gebruikerservaring.
+            </p>
+            <a class="button" href="#projecten">Bekijk mijn werk</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="over" class="section">
+            <h2>Over jezelf</h2>
+            <p>
+                Ik ben een gemotiveerde student met een sterke interesse in webontwikkeling. Ik leer graag in de praktijk,
+                stel veel vragen en werk doelgericht aan projecten om mijn technische en communicatieve vaardigheden te versterken.
+            </p>
+        </section>
+
+        <section id="studie" class="section grid-two">
+            <div>
+                <h2>Gevolgde studie</h2>
+                <p>
+                    Graduaat Programmeren aan Arteveldehogeschool (eerste jaar). Focus op software fundamentals,
+                    web development, databanken, algoritmes en samenwerken in projecten.
+                </p>
+            </div>
+            <div class="panel">
+                <h3>Wat ik nu opbouw</h3>
+                <ul>
+                    <li>Stevige basis in HTML, CSS en JavaScript</li>
+                    <li>Inzicht in versiebeheer met Git en GitHub</li>
+                    <li>Leren denken in componenten en herbruikbare code</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="ervaring" class="section">
+            <h2>Werkervaring</h2>
+            <p>
+                Als student ben ik nog aan het begin van mijn professionele traject. Ik bouw vooral ervaring op via
+                schoolprojecten, zelfstandig oefenen en samenwerken met medestudenten aan concrete opdrachten.
+            </p>
+        </section>
+
+        <section id="skills" class="section grid-two">
+            <div>
+                <h2>Technologieen en tools</h2>
+                <div class="tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                </div>
+            </div>
+            <div>
+                <h2>Passies en interesses</h2>
+                <p>
+                    Ik haal energie uit technologie, probleemoplossing en het tastbaar maken van ideeen. Buiten het coderen
+                    ben ik geinteresseerd in UX, productiviteit en hoe software dagelijkse processen slimmer kan maken.
+                </p>
+            </div>
+        </section>
+
+        <section id="meerwaarde" class="section accent-block">
+            <h2>Welke meerwaarde kan ik creeren?</h2>
+            <p>
+                Ik combineer leergierigheid met discipline: ik ga gestructureerd te werk, werk feedback snel uit en hou
+                altijd de eindgebruiker in gedachten. Zo draag ik bij aan teams die betrouwbare software willen bouwen.
+            </p>
+        </section>
+
+        <section id="projecten" class="section">
+            <h2>Mijn werk: projecten</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Eindopdracht Gamescom 2026</h3>
+                    <p>Schoolproject rond Gamescom 2026 met focus op webontwikkeling en heldere gebruikerservaring.</p>
+                    <a href="https://github.com/pgm-yorbenbogaert/eindopdracht-gamescom-2026-pgm-yorbenbogaert" target="_blank" rel="noopener noreferrer">Bekijk op GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <h2>Contactgegevens</h2>
+            <p><strong>Naam:</strong> Yorben Bogaert</p>
+            <p><strong>E-mail:</strong> <a href="mailto:bogaert.yorben1@gmail.com">bogaert.yorben1@gmail.com</a></p>
+            <p><strong>GSM:</strong> <a href="tel:+32476754762">+32 476 75 47 62</a></p>
+
+            <h3>Sociale media</h3>
+            <p>
+                <a href="https://www.linkedin.com/in/yorben-bogaert-620223332/?locale=nl-NL" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                |
+                <a href="https://github.com/pgm-yorbenbogaert" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+
+            <h3>Bericht sturen (optioneel)</h3>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Naam</label>
+                <input id="name" name="name" type="text" placeholder="Jouw naam" required>
+
+                <label for="message">Vraag of bericht</label>
+                <textarea id="message" name="message" rows="4" placeholder="Typ hier je bericht" required></textarea>
+
+                <button type="submit">Verstuur</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Yorben Bogaert - Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
